@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output (scripts/build.ts)
+dist/
+
+# Generated files (scripts/build.ts)
+src/generated/
+
+# TypeScript, coverage & logs
+*.tsbuildinfo
+coverage/
+*.log
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
